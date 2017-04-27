@@ -1,1 +1,1 @@
-[Please visit our external wiki](http://www.hellfire-tbc.com/wiki/index.php?title=Main_Page)
+[Please visit our external wiki](http://wiki.looking4group.eu/index.php/Main_Page)
